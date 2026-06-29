@@ -1,42 +1,222 @@
-Console-Based Application
-Project Overview
+# 🎬 Book My Show - Movie Ticket Booking System (C)
 
-This project is a static console-based application developed using the C programming language. The application is designed to demonstrate fundamental programming concepts including loops, conditional statements, functions, and basic data handling techniques. It operates entirely through a command-line interface where users interact using text-based inputs.
+A console-based **Movie Ticket Booking System** developed in **C Programming**. This project simulates an online movie ticket booking platform where users can register, log in, choose cities, movies, theatres, show timings, seats, snacks, and complete payments through different payment methods.
 
-The project focuses on improving logical thinking, structured programming, and problem-solving skills through a simple and interactive menu-driven system.
+---
 
-Features
-Interactive command-line interface
-Menu-driven navigation system
-Efficient user input handling
-Implementation of loops and conditional statements
-Modular programming using functions
-Lightweight and easy to execute
-Technologies Used
-Programming Language: C
-Development Environment: Replit
-Interface: Console / Command-Line Interface (CLI)
-Example Usage
-Run the application in the terminal or Replit console.
-Select an option from the displayed menu.
-Enter the required inputs when prompted.
-View the generated results directly in the console.
-Learning Outcomes
+## 📌 Features
 
-This project helped in understanding:
+- 👤 User Registration & Login
+  - Mobile Number Registration
+  - Email Registration
+  - Password Authentication
 
-Console-based application flow
-User input handling in C
-Implementation of logical operations
-Use of functions for modular programming
-Structured coding practices
-Problem-solving techniques
-Future Improvements
-Add file handling for permanent data storage
-Improve input validation and error handling
-Enhance user interaction and menu design
-Convert the project into a GUI-based application
-Add database connectivity for advanced features
-Conclusion
+- 🌍 Multiple Cities
+  - Hyderabad
+  - Mumbai
+  - Chennai
+  - Vizag
+  - Kolkata
 
-This project serves as a strong foundation for learning programming fundamentals using C. It demonstrates how basic programming concepts can be combined to build an interactive and functional console application.
+- 🎥 Movie Selection
+  - Animal
+  - Hi Nanna
+  - Guntur Kaaram
+  - Salaar
+
+- 🏢 Theatre Selection
+  - Multiple theatres available for every city
+
+- 🕒 Show Timing Selection
+  - Multiple timings
+  - Date validation
+
+- 💺 Seat Booking
+  - Balcony
+  - First Class
+  - Maximum 6 seats per booking
+  - Seat confirmation and modification
+
+- 🍿 Snacks Ordering
+  - Popcorn
+  - Cold Drinks
+  - Combo Meals
+  - Additional charges added automatically
+
+- 💳 Payment Methods
+  - UPI
+  - Credit Card
+  - Debit Card
+
+- 🧾 Booking Confirmation
+  - Customer Name
+  - Selected Seats
+  - Number of Tickets
+  - Total Amount
+  - Payment Confirmation
+
+---
+
+## 🛠 Technologies Used
+
+- C Programming
+- Standard C Libraries
+  - stdio.h
+  - stdlib.h
+  - string.h
+
+---
+
+## 📂 Project Structure
+
+```
+Movie-Ticket-Booking-System/
+│
+├── main.c
+├── README.md
+```
+
+---
+
+## ⚙️ How to Run
+
+### Compile
+
+```bash
+gcc main.c -o movie_booking
+```
+
+### Execute
+
+```bash
+./movie_booking
+```
+
+For Windows
+
+```bash
+gcc main.c -o movie_booking.exe
+movie_booking.exe
+```
+
+---
+
+## 🖥️ Workflow
+
+```
+User Registration/Login
+          │
+          ▼
+     Select City
+          │
+          ▼
+     Select Movie
+          │
+          ▼
+    Select Theatre
+          │
+          ▼
+     Select Date
+          │
+          ▼
+    Select Show Time
+          │
+          ▼
+      Book Seats
+          │
+          ▼
+    Order Snacks
+          │
+          ▼
+    Choose Payment
+          │
+          ▼
+ Booking Confirmation
+```
+
+---
+
+## ✅ Input Validation
+
+- Valid mobile number
+- Valid email login
+- Password authentication
+- Date validation
+- Seat limit validation
+- Card validation
+- UPI validation
+- PIN validation
+
+---
+
+## 📸 Sample Output
+
+```
+WELCOME TO BOOK MY SHOW
+
+Select City:
+1. Hyderabad
+2. Mumbai
+3. Chennai
+4. Vizag
+5. Kolkata
+
+Select Movie:
+1. Animal
+2. Hi Nanna
+3. Guntur Kaaram
+4. Salaar
+
+Select Theatre
+
+Select Date
+
+Select Show Timing
+
+Select Seats
+
+Add Snacks
+
+Choose Payment Method
+
+Booking Successful!
+```
+
+---
+
+## 🚀 Future Improvements
+
+- Admin Panel
+- Database Integration (MySQL)
+- Real-time Seat Availability
+- Dynamic Movie Management
+- Online Payment Gateway
+- Ticket Cancellation
+- Booking History
+- QR Code Ticket Generation
+- File Handling for User Data
+- GUI using C Graphics/GTK
+
+---
+
+## 🎯 Learning Outcomes
+
+This project demonstrates:
+
+- Functions
+- Arrays
+- Conditional Statements
+- Loops
+- String Handling
+- Input Validation
+- Modular Programming
+- Menu-driven Programming
+- Console-based User Interface
+
+---
+
+## 👨‍💻 Author
+
+**Rishith Reddy**
+
+If you found this project useful, don't forget to ⭐ the repository.
